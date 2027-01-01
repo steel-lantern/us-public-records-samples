@@ -44,7 +44,7 @@ California and New York City give one center separate licenses for babies, presc
 
 ### How do you know which daycares share an owner?
 
-By the company's name on the license. Without one, by the same company website or email domain, the same email, or the same phone. A person's name alone is never enough: email, phone, website or mailing address must match too. Church and school district names are not used. Locations are counted inside one state.
+From what the daycares themselves gave the State. A person's name alone is never enough. Church and school district names are not used. Locations are counted inside one state.
 
 ### Are closed and expired licenses in the list?
 

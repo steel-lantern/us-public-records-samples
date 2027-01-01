@@ -177,7 +177,7 @@ Firms whose own entry in a state register or a city tax list says that they rent
 
 ### How the counting works
 
-Two entries become one row only when they share an email, a phone and name, or a name and mailing address. Permits past their date that the city has not closed count as current, and `permit_status` says "renewal due". Florida licenses more than 60 days past their date are left out unless you include expired permits; delinquent ones then say "delinquent". Permits whose status the publisher calls incomplete or on hold, or whose end date is no date or lies far off, are left out the same way. Hotels, inns with ten units or more and campgrounds are left out unless you tick them. Lake Pleasant, NY publishes a list by the year, and the one of 2026 to 2027 is not up yet, so its 26 rentals come with expired permits only. The 15 licenses of Hudson, WI ended on September 30, 2026 and come the same way.
+Each host is one row, with all of the rentals counted. Permits past their date that the city has not closed count as current, and `permit_status` says "renewal due". Florida licenses more than 60 days past their date are left out unless you include expired permits; delinquent ones then say "delinquent". Permits whose status the publisher calls incomplete or on hold, or whose end date is no date or lies far off, are left out the same way. Hotels, inns with ten units or more and campgrounds are left out unless you tick them. Lake Pleasant, NY publishes a list by the year, and the one of 2026 to 2027 is not up yet, so its 26 rentals come with expired permits only. The 15 licenses of Hudson, WI ended on September 30, 2026 and come the same way.
 
 ## Permit lookup
 

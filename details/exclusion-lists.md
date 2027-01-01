@@ -51,7 +51,7 @@ Counted on 25 December 2026. "Listed now" leaves out records that the list itsel
 
 **SAM.gov is checked whole.** Its 164,732 entries are 124,298 exclusions, 2,593 proceedings that are still pending, 36,531 sanctions entries of the Treasury (OFAC) and 1,310 ships. Many exclusions by HHS stand on SAM.gov and on the OIG list, and the row then names both. 2,375 entries by HHS had neither their name nor their NPI on the OIG list on 25 December 2026, so checking both finds more.
 
-The lists are read fresh for every order. SAM.gov and a few lists that are slow or change seldom (Florida, Illinois, CMS, TRICARE and the FDA debarments) come from our own dated copy. The date of every list is in your result. If a site does not answer, our copy steps in and the answer says so with its date. A copy that is too old is not used.
+Most lists are read fresh for every order. SAM.gov, Florida, Illinois, CMS, TRICARE and the FDA debarments can be older than today, and so can a list whose site does not answer. The date of every list is in your result, and a list that is too old is not used.
 
 **States whose list is not in this check:** Colorado, Hawaii, Indiana, Kansas, Maine, Massachusetts, Michigan, Minnesota, Mississippi, Nevada, North Carolina, Ohio, Oregon, Tennessee and West Virginia. Their sites refuse programs, or their terms do not allow this use. Every row names them, and the record `LISTS` gives the reason and the official page for each. For New Mexico, Oklahoma, Rhode Island, South Dakota, Utah, Virginia and Wisconsin we found no published list of their own. The federal list covers all states.
 

@@ -96,7 +96,7 @@ Read on December 25, 2026. The numbers are companies on the office's own list; f
 | New York City | building debris 970, trade waste 261, own waste 397, oversize loads 1,158 in 12 months |
 | Connecticut | liquor transporters 102 |
 
-A permit is put on a company only when the name and a second detail fit: USDOT number, phone, street or ZIP code, or when it is a registered name (Inc, LLC) that no other active company has. In New York, New Jersey, Connecticut, Pennsylvania, Nevada, Texas and Washington, 23,348 active companies were found that way.
+A permit is put on a company only when it fits that one company. In New York, New Jersey, Connecticut, Pennsylvania, Nevada, Texas and Washington, 23,348 active companies have one.
 
 For Washington's movers, solid waste haulers and buses we open the office's own page of each company, because its list shows a company as active when any one of its permits is. A canceled permit is left out.
 
